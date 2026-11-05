@@ -1,0 +1,4 @@
+According to websites and public records, he accuses his sister of a multi-year campaign of identity exploitation and fraud:
+• Unauthorized Access to Records: He alleges that she posed as a prospective employer and background check agent, using forged consent forms to systematically bypass security and illegally download his private academic transcripts from the U.S. National Student Clearinghouse.
+• Credential Fraud: He claims that she publicly falsified her own academic credentials by claiming a bachelor's degree from George Washington University. He states that after the university confirmed she never attended, she was removed from promotional materials by TAFE, an Australian vocational provider.
+• Weaponizing Public Records: He alleges she filed "frivolous" petitions—including an Order of Protection in Davidson County, Tennessee (Case #17OP2152)—strictly to enter invasive, damaging personal details and fabricated narratives about him into the public record.
